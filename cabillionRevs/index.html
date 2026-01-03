@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medel Kaye Cabillion - IT Journey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#slider-gallery">Gallery Slider</a></li>
+            <li><a href="#tours">My Tours</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <div id="home" class="hero">
+        <h1>Medel Kaye Cabillion</h1>
+        <p>Exploring IT and Technology through Educational Adventures in Cebu and Bohol</p>
+        <a href="#slider-gallery" class="btn">View Gallery</a>
+        <a href="#tours" class="btn">My Journey</a>
+    </div>
+
+    <!-- FLEXIBLE SLIDING GALLERY SECTION -->
+    <div id="slider-gallery" class="container">
+        <h2>📸 Gallery Showcase</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 2rem;">Add any picture - portrait, landscape, or square - it will fit perfectly!</p>
+        
+        <div class="gallery-slider">
+            <div class="gallery-track">
+                <!-- Slide 1: Your Resume/CV -->
+                <div class="gallery-slide">
+                    <img src="resume.jpg" alt="Resume">
+                    <div class="gallery-caption">
+                        <h3>📄 My Resume</h3>
+                        <p>Professional qualifications and achievements - Ready to download and share</p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="gallery-slide">
+                    <img src="cert1.jpg.jfif" alt="Certificate">
+                    <div class="gallery-caption">
+                        <h3> Certification in tarsier 117</h3>
+                        <p>The image displays an official Certificate of Appearance issued by the Provincial Disaster Risk Reduction and Management Office (PDRRMO) of the Province of Bohol, Philippines.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="cert2.jpg.jfif" alt="Certificate">
+                    <div class="gallery-caption">
+                        <h3> Certification in W.A.T.T</h3>
+                        <p>This document is a Certificate of Completion awarded to Medel Kaye Cabillion by World of Adventures Travel and Tours.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="CebuInIt.jpg.jfif" alt="Cebu UP InIT">
+                    <div class="gallery-caption">
+                        <h3>💼 Cebu UP InIT</h3>
+                        <p>Technology Business Incubator visit - Learning about startup innovation and ICT development</p>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-slide">
+                    <img src="rivan.jpg.jfif" alt="Rivan IT">
+                    <div class="gallery-caption">
+                        <h3>🔧 Rivan IT Training</h3>
+                        <p>Hands-on IT certification training in Cisco, Cybersecurity, and Cloud Technologies</p>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-slide">
+                    <img src="Dynata.jpg.jfif" alt="Dynata">
+                    <div class="gallery-caption">
+                        <h3>📊 Dynata Visit</h3>
+                        <p>Global market research data operations - Understanding data collection and research</p>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-slide">
+                    <img src="Mata.jpg.jfif" alt="Mata Technologies">
+                    <div class="gallery-caption">
+                        <h3>🥽 Mata Technologies</h3>
+                        <p>Exploring VR and 360° virtual tour innovations for tourism and real estate</p>
+                    </div>
+                </div>
+
+                
+                <div class="gallery-slide">
+                    <img src="Tarsier1173.jpg" alt="Chocolate Hills">
+                    <div class="gallery-caption">
+                        <h3>🏔️ Tarsier 117</h3>
+                        <p>The Tarsier 117 in Bohol City is a charming spot dedicated to the protection and appreciation of the Philippine tarsier, one of the world’s smallest primates.</p>
+                    </div>
+                </div>
+
+                <!-- ADD MORE SLIDES HERE - Just copy this block:
+                <div class="gallery-slide">
+                    <img src="YOUR_IMAGE.jpg" alt="Description">
+                    <div class="gallery-caption">
+                        <h3>🎯 Your Title</h3>
+                        <p>Your description here</p>
+                    </div>
+                </div>
+                -->
+            </div>
+
+            <button class="gallery-nav prev" onclick="moveSlide(-1)">‹</button>
+            <button class="gallery-nav next" onclick="moveSlide(1)">›</button>
+        </div>
+
+        <div class="gallery-dots" id="galleryDots">
+            <!-- Dots will be generated automatically by JavaScript -->
+        </div>
+    </div>
+
+    <div id="tours" class="container">
+        <h2>My IT Educational Tours</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="CebuUp.jpg.jfif" alt="Cebu UP">
+                <div class="card-content">
+                    <h3>Cebu UP InIT</h3>
+                    <p>📍 Gorordo Avenue, Lahug, Cebu City</p>
+                    <p>Technology Business Incubator nurturing ICT startups in Central Visayas</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="rivanITIT.jpg.jfif" alt="Rivan">
+                <div class="card-content">
+                    <h3>Rivan IT</h3>
+                    <p>📍 V. Rama Ave., Cebu City</p>
+                    <p>IT training and certification in Cisco, Cybersecurity, and Cloud</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Dynata123.jpg.jfif" alt="Dynata">
+                <div class="card-content">
+                    <h3>Dynata</h3>
+                    <p>📍 MEZ II, Basak, Lapu-Lapu City</p>
+                    <p>Global market research data company and operations center</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="matata.jpg.jfif" alt="Mata">
+                <div class="card-content">
+                    <h3>Mata Technologies</h3>
+                    <p>📍 Gen. Maxilom Ave., Cebu City</p>
+                    <p>VR and 360° virtual tours for real estate and tourism</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="baiHotel.jpg" alt="Tarsier">
+                <div class="card-content">
+                    <h3>Bai Hotel</h3>
+                    <p>📍  Mandaue City, Cebul</p>
+                    <p>is a modern, 4-star business and leisure hotel in Mandaue City, Cebu</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="chocohills.jpg.jfif" alt="Chocolate">
+                <div class="card-content">
+                    <h3>Chocolate Hills</h3>
+                    <p>📍 Bohol</p>
+                    <p>Natural geological wonder with over 1,200 cone-shaped hills</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="about" class="container">
+        <h2>About My IT Journey</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <img src="prof.jpg.jfif" alt="Profile" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover; margin-bottom: 2rem; box-shadow: 0 5px 20px rgba(0,0,0,0.2);">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">Aspiring IT Professional</h3>
+            <p style="text-align: justify; line-height: 1.8;">
+                Your journey begins by finding what problem you genuinely want to solve—that's your focus. Build things you care about, even small personal projects, because that's how passion turns into skill. When you get a starting job, remember your biggest assets are empathy and communication, not just code. IT is about helping people use tech. Keep your curiosity alive; the field is always changing. Network with mentors and peers. Your career isn't a checklist; it's a series of interesting problems you solve, one human interaction at a time.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Medel Kaye Cabillion - IT Journey</p>
+        <p>Exploring technology in Cebu and Bohol 🇵🇭💻</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
